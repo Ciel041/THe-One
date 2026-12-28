@@ -1,0 +1,6 @@
+{
+  "name": "The One",
+  "description": "3D arena fighter featuring timed parries, projectile deflection, stamina, shadow step, modular entry animations, cosmetic decos, persistent stats, and a multi-page party lobby.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
